@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>あまじょっぱジェネレーター</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <h1>🍯 あまじょっぱジェネレーター</h1>
+
+    <p>食材を選んでね！</p>
+
+<div class="food-list">
+
+<label>
+<input type="radio" name="food" value="パン" checked>
+🍞 パン
+</label>
+
+<label>
+<input type="radio" name="food" value="ご飯">
+🍚 ご飯
+</label>
+
+<label>
+<input type="radio" name="food" value="じゃがいも">
+🥔 じゃがいも
+</label>
+
+<label>
+<input type="radio" name="food" value="鶏肉">
+🍗 鶏肉
+</label>
+
+<label>
+<input type="radio" name="food" value="卵">
+🥚 卵
+</label>
+
+</div>
+
+<button>🎲 ガチャを回す！</button>
+<div id="result"></div>
+
+<div class="memo-area">
+
+    <label for="memo">💭 ひとことメモ</label>
+
+    <textarea
+        id="memo"
+        placeholder="例）ベーコンをカリカリにしたい"
+    ></textarea>
+
+</div>
+    
+
+    <script src="script.js"></script>
+
+</body>
+</html>
